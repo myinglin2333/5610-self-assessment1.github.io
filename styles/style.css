@@ -1,0 +1,187 @@
+/* Basic styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color:aliceblue;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+}
+/* Nav */
+nav {
+    background-color: mediumslateblue;
+    padding: 1rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav ul {
+    justify-content: center;
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+nav a{
+    color: white;
+}
+
+/* Main content */
+main {
+    flex: 1;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+    width: 100%;
+}
+
+h1{
+    text-align: center;
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 3px solid #333;
+}
+
+h2{
+    color:mediumslateblue;
+    margin: 1rem 0 1rem;
+    padding-left: 5px;
+}
+
+h3{
+    color: #34495e;
+    margin: 1rem 0 0.8rem;
+}
+
+section {
+    background-color: white;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 6px;
+}
+
+/* Grid layout */
+.grid-container > div {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.grid-item {
+    flex: 1;
+    background-color: #e0e0e0;
+    padding: 2rem;
+    text-align: center;
+    border: 1px solid #ccc;
+    font-weight: bold;
+}
+
+/* Box Model */
+.box-model {
+    margin: 2rem 0;
+}
+
+.box-row {
+    display: flex;
+    margin-bottom: 20px;
+    gap: 1rem;
+}
+
+.box-item {
+    flex: 1;
+    background-color: #e0e0e0;
+    text-align: center;
+    padding: 20px 0;
+    font-weight: bold;
+}
+
+/* Font size */
+.font-lists {
+    margin: 2rem 0;
+    padding: 1.5 rem;
+}
+
+.font-lists li {
+    list-style: none;
+    margin-bottom: 1rem;
+}
+
+/* Positioning */
+.positioning-demo {
+    position: relative;
+    padding: 2rem;
+    min-height: 600px;
+    border: 1px solid;
+    margin: 2rem 0;
+}
+
+.position-box {
+    width: 100px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    justify-content: center;
+}
+
+.static-box {
+    position: static;
+    background-color: #e6f7ff;
+    padding: 1rem;
+    margin-bottom: 2rem;
+    border: 1px solid;
+}
+
+.relative-box {
+    position: relative;
+    top: 20px;
+    left: 30px;
+    background-color: #e6f7ff;
+    padding: 1rem;
+    margin-bottom: 2rem;
+    border: 1px solid;
+}
+
+.absolute-box {
+    position: absolute;
+    top: 450px;
+    right: 2rem;
+    background-color: #e6f7ff;
+    padding: 1rem;
+    border: 1px solid;
+}
+
+.fixed-box {
+    position: fixed;
+    bottom: 100px;
+    right: 2rem;
+    background-color: #e6f7ff;
+    padding: 1rem;
+    border: 1px solid;
+}
+
+.sticky-box {
+    position: sticky;
+    top: 100px;
+    background-color: #e6f7ff;
+    padding: 1rem;
+    border: 1px solid;
+}
+
+/* footer */
+footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background-color: mediumslateblue;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+

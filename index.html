@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML & CSS Fundamentals Guide</title>
+    <!-- Link for styles folder-->
+    <link href="styles/style.css" rel="stylesheet" />
+</head>
+
+<body>
+    <!-- Navigation bar-->
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#html-tags">HTML Tags</a></li>
+            <li><a href="#seo">SEO Headers</a></li>
+            <li><a href="#grid">3x3 Grid</a></li>
+            <li><a href="#box-model">Box Model</a></li>
+            <li><a href="#font-sizes">Font Sizes</a></li>
+            <li><a href="#positioning">CSS Positioning</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content-->
+    <main>
+        <h1 id="home">HTML & CSS Guide</h1>
+
+        <!-- Section 1: 10 most useful tags in HTML -->
+        <section id="html-tags">
+            <h2>10 Most Useful Tags in HTML</h2>
+            <p>Here are the 10 most useful HTML tags for web development:</p>
+            
+            <ol>
+                <li>&lt;div&gt;: The generic container for flow content</li>
+                <li>&lt;span&gt;: The generic inline container for phrasing content</li>
+                <li>&lt;img&gt;: Embeds an image into the document</li>
+                <li>&lt;a&gt;: Creates a hyperlink to other pages or resources</li>
+                <li>&lt;h1&gt;-&lt;h6&gt;: Represent six levels of section headings</li>
+                <li>&lt;header&gt;: Represents introductory content</li>
+                <li>&lt;section&gt;: Represents a generic standalone section of a document</li>
+                <li>&lt;ul&gt;: Represents an unordered list of elements</li>
+                <li>&lt;nav&gt;: Represents a section of a page whose purpose is to provide navigation links</li>
+                <li>&lt;footer&gt;: Represents a footer of a document or section </li>
+            </ol>
+        </section>
+
+        <!-- Section 2: SEO header tags-->
+        <section id="seo">
+            <h2>Some Important SEO Header Tags</h2>
+            <p>Here are the most important header tags to add to your pages:</p>
+            
+            <ul>
+                <li>&lt;title&gt;: Defines the document's title that is shown in a brower's title bar and search results</li>
+                <li>&lt;h1&gt;: The main title of the page, use only one per page</li>
+                <li>&lt;h2&gt;-&lt;h6&gt;: Subsection headings for futher content organization</li>
+                <li>&lt;meta name="description"&gt;: Summary of page content for search engines</li>
+                <li>&lt;meta name="author"&gt;: Specifies the content author</li>
+            </ul>
+        </section>
+
+        <!-- Section 3: 3x3 grid layout-->
+        <section id="grid">
+            <h2>3x3 Grid Layout</h2>
+            <p>Here is the 3x3 grid layout that created by using divs and spans only:</p>
+            
+            <div class="grid-container">
+                <div>
+                    <span class="grid-item">1</span>
+                    <span class="grid-item">2</span>
+                    <span class="grid-item">3</span>
+                </div>
+                <div>
+                    <span class="grid-item">4</span>
+                    <span class="grid-item">5</span>
+                    <span class="grid-item">6</span>
+                </div>
+                <div>
+                    <span class="grid-item">7</span>
+                    <span class="grid-item">8</span>
+                    <span class="grid-item">9</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: -->
+        <section id="box-model">
+            <h2>CSS Box Model Gallery</h2>
+            <p>This gallery shows the CSS box model with different border, margin, and padding values: </p>
+
+            <div class="box-model">
+                <div class="box-row">
+                    <h3>Different Border Values</h3>
+                    <div class="box-item" style="border: 0px solid mediumslateblue">Border: 0px</div>
+                    <div class="box-item" style="border: 5px solid mediumslateblue">Border: 5px</div>
+                    <div class="box-item" style="border: 10px solid mediumslateblue">Border: 10px</div>
+                </div>
+
+                <div class="box-row">
+                    <h3>Different Margin Values</h3>
+                    <div class="box-item" style="margin: 0px">Margin: 0px</div>
+                    <div class="box-item" style="margin: 10px">Margin: 10px</div>
+                    <div class="box-item" style="margin: 20px">Margin: 20px</div>
+                </div>
+
+                <div class="box-row">
+                    <h3>Different Padding Values</h3>
+                    <div class="box-item" style="padding: 0px">Padding: 0px</div>
+                    <div class="box-item" style="padding: 10px">Padding: 10px</div>
+                    <div class="box-item" style="padding: 20px">Padding: 20px</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Font sizes-->
+        <section id="font-sizes">
+            <h2>Font Size with Absolute and Relative Units</h2>
+            <p>This list shows 6 different font size units and when to use them:</p>
+
+            <ul class="font-lists">
+                <li style="font-size: 12px;">
+                    12px (Pixels): Used for fixed-size elements that should never scale.
+                    Example: Set a basic font size to maintain a consistent design style.
+                </li>
+                <li style="font-size: 1em">
+                    1em (Relative to parent) : Used for scalable layout relative to the parent element.
+                    Example: Nested list items that should scale with their container.
+                </li>
+                <li style="font-size: 1.5rem">
+                    1.5rem (Relative to root/html): Used for consistent scaling relative to the root element.
+                    Example: Headings that should be scaled proportionally.
+                </li>
+                <li style="font-size: 12pt">
+                    12pt (points): Used for print stylesheets.
+                    Example: Ensure the text is printed at the specified physical size.
+                </li>
+                <li style="font-size: 100%">
+                    100% (percentage): Used for responsive designs that need to scale with parent.
+                    Example: Text that should adapt to user's browser text size settings.
+                </li>
+                <li style="font-size: 2vw">
+                    2vw (viewport width): Used for text that scales with the viewport width.
+                    Example: Hero section headings that should fill available space.
+                </li>
+            </ul>
+        </section>
+
+        <!-- Seciton 6: Positioning-->
+         <section id="positioning">
+            <h2>CSS Positioning Example</h2>
+            <p>Examples of five positioning types:</p>
+
+            <div class="positioning-demo">
+                <div class="position-box static-box">
+                    Static (Default)
+                </div>
+                <div class="position-box relative-box">
+                    Relative
+                </div>
+                <div class="position-box absolute-box">
+                    Absolute
+                </div>
+                <div class="position-box fixed-box">
+                    Fixed
+                </div>
+                <div class="position-box sticky-box">
+                    Sticky
+                </div>
+            </div>
+
+            <h3>When to Use Each Positioning:</h3>
+            <ul>
+                <li>Static (Default): Used for normal document flow elements.</li>
+                <li>Relative: Used for small adjustments without affecting other elements.</li>
+                <li>Absolute: Used for overlays, tooltips.</li>
+                <li>Fixed: Used for elements that should always be visible.</li>
+                <li>Sticky: Used for section headers or elements that stick during scroll within their parent container.</li>
+            </ul>
+         </section>
+    </main>
+</body>
+
+<footer>
+    <p>© 2026 HTML & CSS Fundamentals Guide</p>
+</footer>
+</html>
